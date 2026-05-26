@@ -1,0 +1,18 @@
+﻿@model Coche
+
+<h1>Detalles del Coche</h1>
+<p>
+    <a asp-action="Index" class="btn btn-secondary">Volver a la lista</a>
+</p>
+<div class="card mb-3">
+    <div class="card-body">
+        <img src="@Model.Imagen" alt="@Model.Marca @Model.Modelo" class="card-img-top" style="width:350px;">
+        <h5 class="card-title">@Model.Marca @Model.Modelo</h5>
+        @if(Model.Motor != null)
+        {
+            <p class="card-text"><strong>Motor:</strong> @Model.Motor.Tipo</p>
+            <p class="card-text"><strong>Caballos:</strong> @Model.Motor.Caballos</p>
+            <p class="card-text"><strong>Potencia:</strong> @Model.Motor.Potencia</p>
+        }
+    </div>
+</div>

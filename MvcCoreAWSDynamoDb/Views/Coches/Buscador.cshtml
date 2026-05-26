@@ -1,0 +1,24 @@
+﻿@model List<Coche>
+
+<h1>BUscador</h1>
+
+<form method="post">
+    <label>Introduzca Marca:</label>
+    <input type="text" name="marca" />
+    <button type="submit" class="btn btn-primary">Buscar</button>
+</form>
+
+@if (Model != null)
+{
+    @foreach (Coche coche in Model)
+    {
+        <div class="card mb-3">
+            <div class="card-body">
+                <img src="@coche.Imagen" alt="@coche.Marca @coche.Modelo" class="card-img-top" style="width:350px">
+                <h5 class="card-title">@coche.Marca @coche.Modelo</h5>
+                <a asp-action="Details" asp-route-idCoche="@coche.IdCoche" class="btn btn-primary">Details</a>
+                <a asp-action="Delete" asp-route-idCoche="@coche.IdCoche" class="btn btn-danger">Eliminar</a>
+            </div>
+        </div>
+    }
+}   

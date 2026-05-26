@@ -1,0 +1,33 @@
+﻿<h1>Crear Coche</h1>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label>Id</label>
+        <input name="IdCoche" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Marca</label>
+        <input name="Marca" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Modelo</label>
+        <input name="Modelo" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Imagen</label>
+        <input name="Imagen" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Motor </label>
+        <input name="motor" class="form-check-input" type="checkbox" value="true" /><br/>
+        <label>Tipo de Motor</label>
+        <input name="tipo" class="form-control" />
+        <label>Caballos</label>
+        <input name="caballos" class="form-control" />
+        <label>Potencia</label>
+        <input name="potencia" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Crear Coche</button>
+</form>
